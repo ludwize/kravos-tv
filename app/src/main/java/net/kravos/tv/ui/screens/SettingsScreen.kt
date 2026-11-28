@@ -144,7 +144,7 @@ fun SettingsTab() {
         item {
             Spacer(Modifier.width(1.dp))
             Text(
-                "Kravos TV · ${BuildConfig.VERSION_NAME}\nKanali: javni iptv-org indeks (github.com/iptv-org/iptv) i tvoje liste. Program: epgshare01.",
+                "IPTV · ${BuildConfig.VERSION_NAME}\nKanali: javni iptv-org indeks (github.com/iptv-org/iptv) i tvoje liste. Program: epgshare01.",
                 color = K.Faint, fontSize = 12.sp, modifier = Modifier.padding(14.dp),
             )
         }

@@ -101,7 +101,7 @@ class CastBridge(private val controller: PlayerController) {
         val client = session()?.remoteMediaClient ?: return
         val meta = MediaMetadata(MediaMetadata.MEDIA_TYPE_MOVIE).apply {
             putString(MediaMetadata.KEY_TITLE, c.name)
-            putString(MediaMetadata.KEY_SUBTITLE, "Kravos TV")
+            putString(MediaMetadata.KEY_SUBTITLE, "IPTV")
             c.logo?.let { addImage(WebImage(Uri.parse(it))) }
         }
         val kind = PlayerController.guessKind(s.url)

@@ -54,7 +54,7 @@ jobs:
       - name: Rename APK
         run: |
           mkdir -p out
-          cp app/build/outputs/apk/release/app-release.apk "out/KravosTV-1.0.${{ github.run_number }}.apk"
+          cp app/build/outputs/apk/release/app-release.apk "out/IPTV-1.0.${{ github.run_number }}.apk"
           ls -la out
 
       - uses: actions/upload-artifact@v4
@@ -72,7 +72,7 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: build-${{ github.run_number }}
-          name: Kravos TV 1.0.${{ github.run_number }}
+          name: IPTV 1.0.${{ github.run_number }}
           body: "Automatic build of ${{ github.sha }}"
           files: out/*.apk
 

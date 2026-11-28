@@ -91,8 +91,8 @@ private fun TopBar(wide: Boolean) {
         Modifier.fillMaxWidth().padding(horizontal = if (wide) 28.dp else 16.dp, vertical = if (wide) 14.dp else 8.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        Text("Kravos", style = MaterialTheme.typography.titleLarge)
-        Text(" TV", style = MaterialTheme.typography.titleLarge, color = K.Accent)
+        Text("IP", style = MaterialTheme.typography.titleLarge)
+        Text("TV", style = MaterialTheme.typography.titleLarge, color = K.Accent)
         if (wide) {
             Spacer(Modifier.width(28.dp))
             Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {

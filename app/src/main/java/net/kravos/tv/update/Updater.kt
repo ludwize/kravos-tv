@@ -42,7 +42,7 @@ object Updater {
     suspend fun download(ctx: Context, r: Release, progress: (Float) -> Unit): File = withContext(Dispatchers.IO) {
         val dir = File(ctx.cacheDir, "updates").apply { mkdirs() }
         dir.listFiles()?.forEach { it.delete() }
-        val out = File(dir, "KravosTV-${r.build}.apk")
+        val out = File(dir, "IPTV-${r.build}.apk")
         Http.client().newCall(Request.Builder().url(r.apkUrl).build()).execute().use { resp ->
             if (!resp.isSuccessful) error("HTTP ${resp.code}")
             val body = resp.body ?: error("prazan odgovor")
