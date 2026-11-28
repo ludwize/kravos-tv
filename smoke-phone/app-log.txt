@@ -1,210 +1,600 @@
-112:10-26 15:32:24.174  1040  1040 D CarrierSvcBindHelper: onPackageAdded: net.kravos.tv
-155:10-26 15:32:24.201  1040  1341 D ImsResolver: maybeAddedImsService, packageName: net.kravos.tv
-158:10-26 15:32:24.201   518  2864 V SplashScreenExceptionList: SplashScreen checking exception for package net.kravos.tv (target sdk:35) -> false
-164:10-26 15:32:24.221   518  2864 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=net.kravos.tv/.ui.MainActivity} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
-168:10-26 15:32:24.223   833   862 V WindowManagerShell: Transition requested: android.os.BinderProxy@5969fb7 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=net.kravos.tv/.ui.MainActivity } baseActivity=ComponentInfo{net.kravos.tv/net.kravos.tv.ui.MainActivity} topActivity=ComponentInfo{net.kravos.tv/net.kravos.tv.ui.MainActivity} origActivity=null realActivity=ComponentInfo{net.kravos.tv/net.kravos.tv.ui.MainActivity} numActivities=1 lastActiveTime=39964 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@455f324} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{a85ae8d net.kravos.tv.ui.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
-170:10-26 15:32:24.232   518  1398 D CoreBackPreview: Window{12a1481 u0 Splash Screen net.kravos.tv}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@3d06314, mPriority=0, mIsAnimationCallback=false}
-209:10-26 15:32:24.348   518   537 V WindowManager: Sent Transition #6 createdAt=10-26 15:32:24.179 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=net.kravos.tv/.ui.MainActivity } baseActivity=ComponentInfo{net.kravos.tv/net.kravos.tv.ui.MainActivity} topActivity=ComponentInfo{net.kravos.tv/net.kravos.tv.ui.MainActivity} origActivity=null realActivity=ComponentInfo{net.kravos.tv/net.kravos.tv.ui.MainActivity} numActivities=1 lastActiveTime=39964 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{a27ecdc Task{82aa19e #8 type=standard A=10192:net.kravos.tv}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{b5311e5 net.kravos.tv.ui.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
-212:10-26 15:32:24.349   518   537 V WindowManager:     info={id=6 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{a27ecdc Task{82aa19e #8 type=standard A=10192:net.kravos.tv}}} m=OPEN f=NONE leash=Surface(name=Task=8)/@0x1b56bae sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{df094ba Task{db82672 #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xb1a9ff3 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
-302:10-26 15:32:24.613   518   802 I SdkSandboxManager: No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10192, mPackageName='net.kravos.tv, mAppProcessToken='null'}
-358:10-26 15:32:24.835   518   548 I ActivityManager: Start proc 3380:net.kravos.tv/u0a192 for next-top-activity {net.kravos.tv/net.kravos.tv.ui.MainActivity}
-681:10-26 15:32:25.316  3380  3380 I net.kravos.tv: Using CollectorTypeCC GC.
-682:10-26 15:32:25.316  3380  3380 W net.kravos.tv: Unexpected CPU variant for x86: x86_64.
-683:10-26 15:32:25.316  3380  3380 W net.kravos.tv: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
-684:10-26 15:32:25.318  3380  3380 E net.kravos.tv: Not starting debugger since process cannot load the jdwp agent.
-735:10-26 15:32:25.397  3380  3380 D nativeloader: Configuring clns-6 for other apk /data/app/~~iQDhIDjnKZOw2-e_P9WImg==/net.kravos.tv-KHnLjlm83NGCp-lcmIS3hQ==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~iQDhIDjnKZOw2-e_P9WImg==/net.kravos.tv-KHnLjlm83NGCp-lcmIS3hQ==/lib/x86_64:/data/app/~~iQDhIDjnKZOw2-e_P9WImg==/net.kravos.tv-KHnLjlm83NGCp-lcmIS3hQ==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/net.kravos.tv
-753:10-26 15:32:25.419  3380  3380 V GraphicsEnvironment: ANGLE GameManagerService for net.kravos.tv: false
-754:10-26 15:32:25.419  3380  3380 V GraphicsEnvironment: net.kravos.tv is not listed in per-application setting
-1545:10-26 15:32:26.135   518  2870 E JobScheduler.JobStatus: App net.kravos.tv became active but still in NEVER bucket
-1624:10-26 15:32:26.328   518  1656 D CoreBackPreview: Window{8af5d93 u0 net.kravos.tv/net.kravos.tv.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@34793b5, mPriority=0, mIsAnimationCallback=false}
-1923:10-26 15:32:27.059   518  2865 D CoreBackPreview: Window{12a1481 u0 Splash Screen net.kravos.tv EXITING}: Setting back callback null
-1924:10-26 15:32:27.059   518   927 W InputManager-JNI: Input channel object '12a1481 Splash Screen net.kravos.tv (client)' was disposed without first being removed with the input manager!
-1960:10-26 15:32:27.198   518   537 I ActivityTaskManager: Displayed net.kravos.tv/.ui.MainActivity for user 0: +2s860ms
-2018:10-26 15:32:27.333  3380  3380 I net.kravos.tv: Waiting for a blocking GC ClassLinker
-2033:10-26 15:32:27.384  1608  1608 I AiAiEcho: AppFetcherImplV2 updateApps package:[net.kravos.tv], userId:[0], reason:[package is added.].
-2094:10-26 15:32:27.559  3380  3490 I KravosTV: iptv-org: 10202 channels, 15815 streams in 2005 ms
-2129:10-26 15:32:27.643  1040  1040 D CarrierSvcBindHelper: onPackageModified: net.kravos.tv
-2138:10-26 15:32:27.722  1040  1341 D ImsResolver: maybeAddedImsService, packageName: net.kravos.tv
-2253:10-26 15:32:28.058  3380  3429 I net.kravos.tv: Background concurrent copying GC freed 1886314(57MB) AllocSpace objects, 0(0B) LOS objects, 49% free, 24MB/48MB, paused 35us,10us total 740.541ms
-2254:10-26 15:32:28.058  3380  3380 I net.kravos.tv: WaitForGcToComplete blocked ClassLinker on Background for 724.476ms
-2293:10-26 15:32:28.186   518  2228 I ImeTracker: net.kravos.tv:73e8788d: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-2294:10-26 15:32:28.186   518  2228 I ImeTracker: net.kravos.tv:73e8788d: onCancelled at PHASE_SERVER_SHOULD_HIDE
-2299:10-26 15:32:28.211  1512  1512 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.tv fieldId=0 fieldName=null extras=null}, false)
-2748:10-26 15:32:29.152   834   834 I SafetyLabelChangedBroadcastReceiver: received broadcast packageName: net.kravos.tv, current user: UserHandle{0}, packageChangeEvent: NEW_INSTALL, intent user: UserHandle{0}
-3185:10-26 15:32:29.396  3380  3809 W KravosTV: GET https://edge8.pink.rs/pinktv/index.m3u8 -> 404
-3406:10-26 15:32:29.672  3380  3896 W KravosTV: GET http://213.91.179.28:8000/play/a03n -> 404
-3427:10-26 15:32:29.794  3380  3849 W KravosTV: GET https://edge8.pink.rs/pinktv/index.m3u8 -> 404
-3429:10-26 15:32:29.797  3380  3873 W KravosTV: GET https://edge8.pink.rs/narodnatv/index.m3u8 -> 404
-3591:10-26 15:32:30.196  3380  3896 W KravosTV: GET https://edge8.pink.rs/narodnatv/index.m3u8 -> 404
-3725:10-26 15:32:30.558  3380  3855 I KravosTV: downloaded https://epgshare01.online/epgshare01/epg_ripper_RS1.xml.gz -> 7157706 b
-3967:10-26 15:32:30.834  3380  3874 W KravosTV: GET https://stream.nmih.hu:4102/live.m3u8 -> 404
-4093:10-26 15:32:31.218  3380  3850 W KravosTV: GET http://109.92.29.10:1935/tvduga/tvduga/playlist.m3u8 -> 404
-4222:10-26 15:32:31.375  3380  4179 D ProfileInstaller: Installing profile for net.kravos.tv
-4275:10-26 15:32:31.463  3380  3853 W KravosTV: GET https://webtvstream.bhtelecom.ba/hls19/rts1_1200.m3u8 -> 403
-4277:10-26 15:32:31.469  3380  3491 W KravosTV: GET https://webtvstream.bhtelecom.ba/hls19/rts1_1200.m3u8 -> 403
-4367:10-26 15:32:31.615  3380  3429 I net.kravos.tv: NativeAlloc concurrent copying GC freed 839456(30MB) AllocSpace objects, 33(5076KB) LOS objects, 46% free, 27MB/51MB, paused 33us,25us total 925.044ms
-4390:10-26 15:32:31.768  3380  3852 W KravosTV: GET https://stream2.nmih.hu:4102/live.m3u8 -> 404
-4465:10-26 15:32:31.970  3380  3839 W KravosTV: GET https://webtvstream.bhtelecom.ba/hls13/bhrtportal_hd_1200.m3u8 -> 403
-4689:10-26 15:32:32.408  3380  3429 I net.kravos.tv: Background young concurrent copying GC freed 909025(26MB) AllocSpace objects, 38(6996KB) LOS objects, 54% free, 19MB/43MB, paused 153us,77us total 109.746ms
-5240:10-26 15:32:32.975  1608  1608 I AiAiEcho: AppFetcherImpl onPackageChanged net.kravos.tv.
-5241:10-26 15:32:32.975  1608  3711 I AiAiEcho: AppIndexer Package:[net.kravos.tv] UserProfile:[0] Enabled:[true].
-5242:10-26 15:32:32.975  1608  3711 I AiAiEcho: AppFetcherImplV2 updateApps package:[net.kravos.tv], userId:[0], reason:[package is updated.].
-5474:10-26 15:32:33.326  3380  3839 W KravosTV: GET https://pluslive.rtrs.tv/plus/plus/playlist.m3u8 -> 403
-5672:10-26 15:32:33.653  1431  3793 I BlockstoreStorage: Clearing Blockstore Data for package net.kravos.tv [CONTEXT service_id=258 ]
-6051:10-26 15:32:34.235  3380  3855 I KravosTV: downloaded https://epgshare01.online/epgshare01/epg_ripper_BA1.xml.gz -> 2217376 b
-6464:10-26 15:32:35.258  3380  3855 I KravosTV: downloaded https://epgshare01.online/epgshare01/epg_ripper_HR1.xml.gz -> 1866671 b
-6466:10-26 15:32:35.260  3380  3855 W KravosTV: epg https://epgshare01.online/epgshare01/epg_ripper_HR1.xml.gz: Unexpected token (position:TEXT ﻿@1:2 in java.io.InputStreamReader@319ede0) 
-6582:10-26 15:32:35.367  3380  3855 I KravosTV: epg: 54 channels, 4589 programmes
-7013:10-26 15:32:36.176  4546  4546 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-7015:10-26 15:32:36.192  4546  4546 I AndroidRuntime: Using default boot image
-7016:10-26 15:32:36.192  4546  4546 I AndroidRuntime: Leaving lock profiling enabled
-7234:10-26 15:32:36.663  4546  4546 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-7653:10-26 15:32:37.817  3380  3429 I net.kravos.tv: Background young concurrent copying GC freed 199272(8983KB) AllocSpace objects, 19(12MB) LOS objects, 48% free, 22MB/43MB, paused 31us,23us total 242.769ms
-7678:10-26 15:32:38.003  3380  3878 W KravosTV: GET https://5aa64ca8b95b8.streamlock.net:4443/edutv/edutelevizija/playlist.m3u8 -> 404
-7694:10-26 15:32:38.159  3380  3881 W KravosTV: GET https://5aa64ca8b95b8.streamlock.net:4443/edutv/edutelevizija/playlist.m3u8 -> 404
-7708:10-26 15:32:38.327  4546  4546 D AndroidRuntime: Shutting down VM
-9003:10-26 15:32:39.609  3380  3847 W KravosTV: GET https://glb.bozztv.com/glb/ssh101/tvrozaje/index.m3u8 -> 404
-12525:10-26 15:32:40.146  3380  3851 W KravosTV: GET https://rtcg-live-open-geo.morescreens.com/RTCG_1_001/playlist.m3u8 -> 403
-12631:10-26 15:32:40.299  3380  3847 W KravosTV: GET https://rtcg-live-open-geo.morescreens.com/RTCG_1_002/playlist.m3u8 -> 403
-12806:10-26 15:32:40.523  3380  3849 W KravosTV: GET https://rtcg-live-open-geo.morescreens.com/RTCG_1_003/playlist.m3u8 -> 403
-13086:10-26 15:32:40.983  3380  3847 W KravosTV: GET https://streaming.radiohub.hr/RadioHub_WEB_streaming/BHWUC27pGZ/3.m3u8 -> 404
-13495:10-26 15:32:41.864  3380  3847 W KravosTV: GET https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/HRT1/default/index.mpd -> 404
-13502:10-26 15:32:41.873  3380  3849 W KravosTV: GET https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/HRT2/default/index.mpd -> 404
-13670:10-26 15:32:42.166  3380  3896 W KravosTV: GET https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/HRT3/default/index.mpd -> 404
-13782:10-26 15:32:42.586  3380  3847 W KravosTV: GET https://webtvstream.bhtelecom.ba/hls16/hrt1_1200.m3u8 -> 403
-13783:10-26 15:32:42.589  3380  3849 W KravosTV: GET https://webtvstream.bhtelecom.ba/hls16/hrt2_1200.m3u8 -> 403
-13812:10-26 15:32:42.740  3380  3847 W KravosTV: GET https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/HRT4/default/index.mpd -> 404
-13860:10-26 15:32:42.870  3380  3896 W KravosTV: GET https://webtvstream.bhtelecom.ba/hls16/hrt3_1200.m3u8 -> 403
-13995:10-26 15:32:43.298  3380  3874 W KravosTV: GET https://178.253.194.105/klasiktv/playlist.m3u8 -> 404
-14019:10-26 15:32:43.485  4939  4939 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-14020:10-26 15:32:43.496  4939  4939 I AndroidRuntime: Using default boot image
-14021:10-26 15:32:43.496  4939  4939 I AndroidRuntime: Leaving lock profiling enabled
-14045:10-26 15:32:43.702  4939  4939 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-14420:10-26 15:32:44.747  4939  4939 D AndroidRuntime: Shutting down VM
-14516:10-26 15:32:45.035  3380  3853 W KravosTV: GET https://stream.nasatv.com.mk/jazztv/hls/jazztv_live.m3u8 -> 404
-14543:10-26 15:32:45.593  3380  3877 W KravosTV: GET https://stream.nasatv.com.mk/rocktv/hls/rocktv_live.m3u8 -> 404
-14559:10-26 15:32:45.703   518  2379 D CoreBackPreview: Window{9016a3e u0 net.kravos.tv/net.kravos.tv.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@4a5ec4a, mPriority=0, mIsAnimationCallback=false}
-14566:10-26 15:32:45.797   518  1105 I ImeTracker: net.kravos.tv:781f7b86: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-14567:10-26 15:32:45.798   518  1105 I ImeTracker: net.kravos.tv:781f7b86: onCancelled at PHASE_SERVER_SHOULD_HIDE
-14570:10-26 15:32:45.803  1512  1512 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.tv fieldId=0 fieldName=null extras=null}, false)
-14579:10-26 15:32:45.944  3380  3851 W KravosTV: GET https://live.mnet.mk/hls/mnet.m3u8 -> 500
-14581:10-26 15:32:45.954  3380  3847 W KravosTV: GET https://live.mnet.mk/hls/mnet-info.m3u8 -> 500
-14583:10-26 15:32:45.957  3380  3853 W KravosTV: GET https://live.mnet.mk/hls/mnet-sport.m3u8 -> 500
-14641:10-26 15:32:46.417  3380  3896 W KravosTV: GET http://live.topestrada.com/live/topestrada/playlist.m3u8 -> 404
-14767:10-26 15:32:46.993  1040  1040 D CarrierSvcBindHelper: onPackageModified: net.kravos.tv
-14780:10-26 15:32:46.998  1040  1341 D ImsResolver: maybeAddedImsService, packageName: net.kravos.tv
-14899:10-26 15:32:47.157  3380  3879 W KravosTV: GET http://23.88.66.93/SLO1/index.m3u8 -> 404
-14979:10-26 15:32:47.331  3380  3851 W KravosTV: GET http://23.88.66.93/SLO2/index.m3u8 -> 404
-15504:10-26 15:32:47.766  1608  1608 I AiAiEcho: AppFetcherImpl onPackageChanged net.kravos.tv.
-15521:10-26 15:32:47.802  1608  3727 I AiAiEcho: AppIndexer Package:[net.kravos.tv] UserProfile:[0] Enabled:[true].
-15522:10-26 15:32:47.802  1608  3727 I AiAiEcho: AppFetcherImplV2 updateApps package:[net.kravos.tv], userId:[0], reason:[package is updated.].
-15567:10-26 15:32:47.876  3380  3847 W KravosTV: GET http://ott.sgn.net/hls/tvurslja.m3u8 -> 404
-18284:10-26 15:32:54.259  5316  5316 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-18285:10-26 15:32:54.264  5316  5316 I AndroidRuntime: Using default boot image
-18286:10-26 15:32:54.265  5316  5316 I AndroidRuntime: Leaving lock profiling enabled
-18310:10-26 15:32:54.440  5316  5316 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-20096:10-26 15:32:55.622  5316  5316 D AndroidRuntime: Shutting down VM
-20666:10-26 15:32:55.987  3380  3851 I KravosTV: health: checked 132 channels, 52 work
-20814:10-26 15:32:56.174  3380  3429 I net.kravos.tv: Background concurrent copying GC freed 237397(10MB) AllocSpace objects, 130(11MB) LOS objects, 49% free, 21MB/42MB, paused 18us,17us total 147.965ms
-38246:10-26 15:33:23.756  1512  1512 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.tv fieldId=0 fieldName=null extras=null}, true)
-38312:10-26 15:33:23.855   518  1215 I WindowManager: finishDrawing of orientation change: Window{8af5d93 u0 net.kravos.tv/net.kravos.tv.ui.MainActivity} 113ms
-38315:10-26 15:33:23.873   518  1215 I WindowManager: finishDrawing of orientation change: Window{9016a3e u0 net.kravos.tv/net.kravos.tv.ui.MainActivity} 132ms
-38319:10-26 15:33:23.877   518   537 V WindowManager:     info={id=7 t=CHANGE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{a27ecdc Task{82aa19e #8 type=standard A=10192:net.kravos.tv}}} m=CHANGE f=NONE p=WCT{RemoteToken{1c8b743 DefaultTaskDisplayArea@49970507}} leash=Surface(name=Task=8)/@0x1b56bae sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 640, 320) d=0 r=0->1:0},{WCT{RemoteToken{1c8b743 DefaultTaskDisplayArea@49970507}} m=CHANGE f=NONE p=WCT{RemoteToken{b1ea1c0 Display{#0 state=ON size=640x320 ROTATION_90}}} leash=Surface(name=DefaultTaskDisplayArea)/@0xf67d262 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 640, 320) d=0 r=0->1:-1},{WCT{RemoteToken{b1ea1c0 Display{#0 state=ON size=640x320 ROTATION_90}}} m=CHANGE f=IS_DISPLAY leash=Surface(name=WindowedMagnification:0:31)/@0x88001ae sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 640, 320) d=0 r=0->1:-1}]}
-38457:10-26 15:33:29.815   518  1656 D CoreBackPreview: Window{9016a3e u0 net.kravos.tv/net.kravos.tv.ui.MainActivity}: Setting back callback null
-38458:10-26 15:33:29.817   518  1656 W InputManager-JNI: Input channel object '9016a3e net.kravos.tv/net.kravos.tv.ui.MainActivity (client)' was disposed without first being removed with the input manager!
-38509:10-26 15:33:29.865   518  1656 I ImeTracker: net.kravos.tv:f35113e7: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-38510:10-26 15:33:29.865   518  1656 I ImeTracker: net.kravos.tv:f35113e7: onCancelled at PHASE_SERVER_SHOULD_HIDE
-38513:10-26 15:33:29.867  1512  1512 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.tv fieldId=0 fieldName=null extras=null}, false)
-38607:10-26 15:33:30.557  3380  3847 W KravosTV: GET https://www.xezerxeber.az/stream/index.m3u8 -> 410
-38614:10-26 15:33:30.559  3380  3851 W KravosTV: GET https://cdn10-alvinchannel.yayin.com.tr/alvinchannel/alvinchannel/playlist.m3u8 -> 403
-38618:10-26 15:33:30.621  3380  3848 W KravosTV: GET https://str2.yodacdn.net/kanal35/index.m3u8 -> 403
-38620:10-26 15:33:30.667  3380  3853 W KravosTV: GET https://53be5ef2d13aa.streamlock.net/cubesanewz-secure/smil:cubesanewz-secure-web.smil/playlist.m3u8 -> 403
-38628:10-26 15:33:30.841  3380  3851 W KravosTV: GET https://str2.yodacdn.net/ntv/video.m3u8 -> 403
-38694:10-26 15:33:31.938  1512  1512 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.tv fieldId=0 fieldName=null extras=null}, true)
-38735:10-26 15:33:31.985  3380  3881 W KravosTV: GET https://str.yodacdn.net/azertv/index.m3u8 -> 403
-38758:10-26 15:33:32.020   518  2871 I WindowManager: finishDrawing of orientation change: Window{8af5d93 u0 net.kravos.tv/net.kravos.tv.ui.MainActivity} 88ms
-38761:10-26 15:33:32.022   518   537 V WindowManager:     info={id=8 t=CHANGE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{a27ecdc Task{82aa19e #8 type=standard A=10192:net.kravos.tv}}} m=CHANGE f=NONE p=WCT{RemoteToken{1c8b743 DefaultTaskDisplayArea@49970507}} leash=Surface(name=Task=8)/@0x1b56bae sb=Rect(0, 0 - 640, 320) eb=Rect(0, 0 - 320, 640) d=0 r=1->0:0},{WCT{RemoteToken{1c8b743 DefaultTaskDisplayArea@49970507}} m=CHANGE f=NONE p=WCT{RemoteToken{b1ea1c0 Display{#0 state=ON size=320x640 ROTATION_0}}} leash=Surface(name=DefaultTaskDisplayArea)/@0xf67d262 sb=Rect(0, 0 - 640, 320) eb=Rect(0, 0 - 320, 640) d=0 r=1->0:-1},{WCT{RemoteToken{b1ea1c0 Display{#0 state=ON size=320x640 ROTATION_0}}} m=CHANGE f=IS_DISPLAY leash=Surface(name=WindowedMagnification:0:31)/@0x88001ae sb=Rect(0, 0 - 640, 320) eb=Rect(0, 0 - 320, 640) d=0 r=1->0:-1}]}
-38797:10-26 15:33:32.492  3380  3847 W KravosTV: GET https://str.yodacdn.net/medeniyyettele/index.m3u8 -> 403
-39471:10-26 15:33:39.110  6294  6294 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-39472:10-26 15:33:39.120  6294  6294 I AndroidRuntime: Using default boot image
-39473:10-26 15:33:39.120  6294  6294 I AndroidRuntime: Leaving lock profiling enabled
-39487:10-26 15:33:39.380  6294  6294 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-39543:10-26 15:33:40.454  6294  6294 D AndroidRuntime: Shutting down VM
-39672:10-26 15:33:46.542  6333  6333 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-39673:10-26 15:33:46.545  6333  6333 I AndroidRuntime: Using default boot image
-39674:10-26 15:33:46.546  6333  6333 I AndroidRuntime: Leaving lock profiling enabled
-39688:10-26 15:33:46.645  6333  6333 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-39734:10-26 15:33:47.679  6333  6333 D AndroidRuntime: Shutting down VM
-39825:10-26 15:33:48.569   518  2188 D CoreBackPreview: Window{2b49e46 u0 net.kravos.tv/net.kravos.tv.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@88c58d2, mPriority=0, mIsAnimationCallback=false}
-39828:10-26 15:33:48.600   518   902 I ImeTracker: net.kravos.tv:7ec65196: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-39829:10-26 15:33:48.600   518   902 I ImeTracker: net.kravos.tv:7ec65196: onCancelled at PHASE_SERVER_SHOULD_HIDE
-39832:10-26 15:33:48.601  1512  1512 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.tv fieldId=0 fieldName=null extras=null}, false)
-40606:10-26 15:34:03.510  6457  6457 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-40607:10-26 15:34:03.512  6457  6457 I AndroidRuntime: Using default boot image
-40608:10-26 15:34:03.512  6457  6457 I AndroidRuntime: Leaving lock profiling enabled
-40621:10-26 15:34:03.578  6457  6457 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-40729:10-26 15:34:04.634  6457  6457 D AndroidRuntime: Shutting down VM
-41272:10-26 15:34:37.675  6513  6513 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-41273:10-26 15:34:37.678  6513  6513 I AndroidRuntime: Using default boot image
-41274:10-26 15:34:37.678  6513  6513 I AndroidRuntime: Leaving lock profiling enabled
-41321:10-26 15:34:37.762  6513  6513 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-41410:10-26 15:34:38.822  6513  6513 D AndroidRuntime: Shutting down VM
-41551:10-26 15:34:45.835  6547  6547 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-41552:10-26 15:34:45.838  6547  6547 I AndroidRuntime: Using default boot image
-41553:10-26 15:34:45.838  6547  6547 I AndroidRuntime: Leaving lock profiling enabled
-41567:10-26 15:34:45.908  6547  6547 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-41621:10-26 15:34:46.929  6547  6547 D AndroidRuntime: Shutting down VM
-41706:10-26 15:34:51.816  1512  1512 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.tv fieldId=0 fieldName=null extras=null}, false)
-41789:10-26 15:34:55.830   518   533 D CoreBackPreview: Window{2b49e46 u0 net.kravos.tv/net.kravos.tv.ui.MainActivity}: Setting back callback null
-41790:10-26 15:34:55.833   518   533 W InputManager-JNI: Input channel object '2b49e46 net.kravos.tv/net.kravos.tv.ui.MainActivity (client)' was disposed without first being removed with the input manager!
-41794:10-26 15:34:55.866   518   533 I ImeTracker: net.kravos.tv:603294a: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-41795:10-26 15:34:55.866   518   533 I ImeTracker: net.kravos.tv:603294a: onCancelled at PHASE_SERVER_SHOULD_HIDE
-41798:10-26 15:34:55.868  1512  1512 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.tv fieldId=0 fieldName=null extras=null}, false)
-41806:10-26 15:34:56.984  6592  6592 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-41807:10-26 15:34:56.987  6592  6592 I AndroidRuntime: Using default boot image
-41808:10-26 15:34:56.987  6592  6592 I AndroidRuntime: Leaving lock profiling enabled
-41821:10-26 15:34:57.056  6592  6592 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-41927:10-26 15:34:58.104  6592  6592 D AndroidRuntime: Shutting down VM
-42240:10-26 15:34:59.777   518   537 V WindowManager:     info={id=9 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{df094ba Task{db82672 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0xb1a9ff3 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{a27ecdc Task{82aa19e #8 type=standard A=10192:net.kravos.tv}}} m=TO_BACK f=NONE leash=Surface(name=Task=8)/@0x1b56bae sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{3f16742 token=android.os.Binder@488a5b6})/@0x4cfbd0b sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
-42336:10-26 15:35:06.677  6663  6663 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-42337:10-26 15:35:06.680  6663  6663 I AndroidRuntime: Using default boot image
-42338:10-26 15:35:06.680  6663  6663 I AndroidRuntime: Leaving lock profiling enabled
-42351:10-26 15:35:06.745  6663  6663 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-42421:10-26 15:35:07.775  6663  6663 D AndroidRuntime: Shutting down VM
-42516:10-26 15:35:08.694   518   537 V WindowManager:     info={id=10 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{df094ba Task{db82672 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0xb1a9ff3 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{a27ecdc Task{82aa19e #8 type=standard A=10192:net.kravos.tv}}} m=TO_BACK f=NONE leash=Surface(name=Task=8)/@0x1b56bae sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{3f16742 token=android.os.Binder@488a5b6})/@0x4cfbd0b sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
-42547:10-26 15:35:08.783  1512  1512 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000003 privateImeOptions=null actionName=SEARCH actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.tv fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=404]}, false)
-42548:10-26 15:35:08.783  3380  3380 I ImeTracker: net.kravos.tv:ae4c79b5: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT_BY_INSETS_API
-42553:10-26 15:35:08.785  1512  1512 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000003 privateImeOptions=null actionName=SEARCH actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.tv fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=404]}, true)
-42560:10-26 15:35:08.790  1512  1512 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000003 privateImeOptions=null actionName=SEARCH actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.tv fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}]}, false)
-42562:10-26 15:35:08.790  3380  3380 I ImeTracker: net.kravos.tv:ff63d07f: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
-42573:10-26 15:35:08.823  1512  1512 I AndroidIME: AbstractIme.onActivate():86 LatinIme.onActivate() : EditorInfo = inputType=0x8001(Normal) imeOptions=0x2000003 privateImeOptions=null actionName=SEARCH actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.tv fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], IncognitoMode = false, DeviceLocked = false
-42589:10-26 15:35:08.838   518  2188 I ImeTracker: net.kravos.tv:ae4c79b5: onFailed at PHASE_WM_SHOW_IME_RUNNER
-42601:10-26 15:35:08.865   518  2188 D CoreBackPreview: Window{8af5d93 u0 net.kravos.tv/net.kravos.tv.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@4cbcd39, mPriority=0, mIsAnimationCallback=false}
-42789:10-26 15:35:09.533  3380  3380 I ImeTracker: net.kravos.tv:ff63d07f: onShown
-42828:10-26 15:35:09.595  3380  3380 W FrameTracker: Missed SF frame:PREDICTION_ERROR, 12652, 0, CUJ=J<IME_INSETS_ANIMATION::0@1@net.kravos.tv>
-42888:10-26 15:35:13.021  3380  3429 W net.kravos.tv: Cleared Reference was only reachable from finalizer (only reported once)
-42900:10-26 15:35:16.694   518   890 I ImeTracker: net.kravos.tv:ecb0f58a: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_SOFT_INPUT_BY_BACK_KEY
-42911:10-26 15:35:16.717   518   534 D CoreBackPreview: Window{8af5d93 u0 net.kravos.tv/net.kravos.tv.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@5677d89, mPriority=0, mIsAnimationCallback=false}
-42912:10-26 15:35:16.729  3380  3380 I ImeTracker: net.kravos.tv:67f29e35: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
-42913:10-26 15:35:16.729   518   534 I ImeTracker: net.kravos.tv:67f29e35: onCancelled at PHASE_SERVER_SHOULD_HIDE
-42914:10-26 15:35:16.729  3380  3380 I ImeTracker: net.kravos.tv:ecb0f58a: onHidden
-42916:10-26 15:35:16.979  3380  3380 W FrameTracker: Missed SF frame:PREDICTION_ERROR, 13113, 0, CUJ=J<IME_INSETS_ANIMATION::1@1@net.kravos.tv>
-42923:10-26 15:35:17.861  6749  6749 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-42924:10-26 15:35:17.864  6749  6749 I AndroidRuntime: Using default boot image
-42925:10-26 15:35:17.864  6749  6749 I AndroidRuntime: Leaving lock profiling enabled
-42940:10-26 15:35:17.936  6749  6749 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-42995:10-26 15:35:18.960  6749  6749 D AndroidRuntime: Shutting down VM
-43067:10-26 15:35:19.830  3380  3380 I ImeTracker: net.kravos.tv:714e9062: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT_BY_INSETS_API
-43070:10-26 15:35:19.832  1512  1512 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000003 privateImeOptions=null actionName=SEARCH actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.tv fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}]}, false)
-43071:10-26 15:35:19.832  3380  3380 I ImeTracker: net.kravos.tv:53f6ba3e: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
-43077:10-26 15:35:19.836  1512  1512 I AndroidIME: AbstractIme.onActivate():86 LatinIme.onActivate() : EditorInfo = inputType=0x8001(Normal) imeOptions=0x2000003 privateImeOptions=null actionName=SEARCH actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.tv fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], IncognitoMode = false, DeviceLocked = false
-43134:10-26 15:35:19.904   518  2379 I ImeTracker: net.kravos.tv:714e9062: onFailed at PHASE_WM_SHOW_IME_RUNNER
-43163:10-26 15:35:19.995   518  2379 D CoreBackPreview: Window{8af5d93 u0 net.kravos.tv/net.kravos.tv.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@9d8ea7f, mPriority=0, mIsAnimationCallback=false}
-43182:10-26 15:35:20.013  3380  3380 I ImeTracker: net.kravos.tv:53f6ba3e: onShown
-43208:10-26 15:35:20.079  3380  3380 W FrameTracker: Missed SF frame:UNKNOWN: 80, 13391, 0, CUJ=J<IME_INSETS_ANIMATION::0@1@net.kravos.tv>
-43255:10-26 15:35:41.948   518  2379 I ImeTracker: net.kravos.tv:30d383d6: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_SOFT_INPUT_BY_BACK_KEY
-43267:10-26 15:35:41.966   518   534 D CoreBackPreview: Window{8af5d93 u0 net.kravos.tv/net.kravos.tv.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@72d2f38, mPriority=0, mIsAnimationCallback=false}
-43268:10-26 15:35:41.981  3380  3380 I ImeTracker: net.kravos.tv:33c85d81: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
-43269:10-26 15:35:41.981   518  2188 I ImeTracker: net.kravos.tv:33c85d81: onCancelled at PHASE_SERVER_SHOULD_HIDE
-43270:10-26 15:35:41.981  3380  3380 I ImeTracker: net.kravos.tv:30d383d6: onHidden
-43302:10-26 15:35:42.230  3380  3380 W FrameTracker: Missed SF frame:PREDICTION_ERROR, 22709, 0, CUJ=J<IME_INSETS_ANIMATION::1@1@net.kravos.tv>
+189:11-28 20:45:58.228  1049  1348 D ImsResolver: maybeAddedImsService, packageName: net.kravos.tv
+224:11-28 20:45:58.282  2655  2655 I net.kravos.tv: Using CollectorTypeCC GC.
+225:11-28 20:45:58.285  2655  2655 W net.kravos.tv: Unexpected CPU variant for x86: x86_64.
+226:11-28 20:45:58.285  2655  2655 W net.kravos.tv: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+229:11-28 20:45:58.300  2655  2655 E net.kravos.tv: Not starting debugger since process cannot load the jdwp agent.
+342:11-28 20:45:58.437  2655  2655 D nativeloader: Configuring clns-6 for other apk /data/app/~~eVRzPVZSSCqxPhoHJhIzFg==/net.kravos.tv-NGf3h84Oyb28BbPJNGLdog==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~eVRzPVZSSCqxPhoHJhIzFg==/net.kravos.tv-NGf3h84Oyb28BbPJNGLdog==/lib/x86_64:/data/app/~~eVRzPVZSSCqxPhoHJhIzFg==/net.kravos.tv-NGf3h84Oyb28BbPJNGLdog==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/net.kravos.tv
+365:11-28 20:45:58.477  2655  2655 V GraphicsEnvironment: ANGLE GameManagerService for net.kravos.tv: false
+366:11-28 20:45:58.477  2655  2655 V GraphicsEnvironment: net.kravos.tv is not listed in per-application setting
+385:11-28 20:45:58.519  2655  2711 W KravosTV: catalog refresh: java.net.UnknownHostException: Unable to resolve host "iptv-org.github.io": No address associated with hostname
+397:11-28 20:45:58.524  2655  2710 W KravosTV: epg https://epgshare01.online/epgshare01/epg_ripper_RS1.xml.gz: Unable to resolve host "epgshare01.online": No address associated with hostname
+398:11-28 20:45:58.524  2655  2710 W KravosTV: epg https://epgshare01.online/epgshare01/epg_ripper_BA1.xml.gz: Unable to resolve host "epgshare01.online": No address associated with hostname
+399:11-28 20:45:58.525  2655  2710 W KravosTV: epg https://epgshare01.online/epgshare01/epg_ripper_HR1.xml.gz: Unable to resolve host "epgshare01.online": No address associated with hostname
+411:11-28 20:45:58.583  2655  2710 I KravosTV: epg: 0 channels, 0 programmes
+412:11-28 20:45:58.584  2655  2711 I KravosTV: health: checked 0 channels, 0 work
+492:11-28 20:45:58.732   520  2231 W InputManager-JNI: Input channel object '3299c74 net.kravos.tv/net.kravos.tv.ui.MainActivity (client)' was disposed without first being removed with the input manager!
+623:11-28 20:45:58.924   520   818 D CoreBackPreview: Window{58add34 u0 net.kravos.tv/net.kravos.tv.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@313f02a, mPriority=0, mIsAnimationCallback=false}
+829:11-28 20:45:59.380   520  2237 I WindowManager: finishDrawing of relaunch: Window{58add34 u0 net.kravos.tv/net.kravos.tv.ui.MainActivity} 1010ms
+834:11-28 20:45:59.396   520   542 I ActivityTaskManager: Displayed net.kravos.tv/.ui.MainActivity for user 0: +1s536ms
+838:11-28 20:45:59.425   520   991 W InputManager-JNI: Input channel object 'd7fc469 Splash Screen net.kravos.tv (client)' was disposed without first being removed with the input manager!
+839:11-28 20:45:59.425   520  2021 D CoreBackPreview: Window{d7fc469 u0 Splash Screen net.kravos.tv EXITING}: Setting back callback null
+1080:11-28 20:45:59.854   520   901 E JobScheduler.JobStatus: App net.kravos.tv became active but still in NEVER bucket
+1394:11-28 20:46:00.317   520   991 I ImeTracker: net.kravos.tv:83d6bc14: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+1395:11-28 20:46:00.317   520   991 I ImeTracker: net.kravos.tv:83d6bc14: onCancelled at PHASE_SERVER_SHOULD_HIDE
+1404:11-28 20:46:00.325  1514  1514 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.tv fieldId=0 fieldName=null extras=null}, false)
+1471:11-28 20:46:00.379   837   837 I SafetyLabelChangedBroadcastReceiver: received broadcast packageName: net.kravos.tv, current user: UserHandle{0}, packageChangeEvent: NEW_INSTALL, intent user: UserHandle{0}
+1520:11-28 20:46:00.502  1049  1049 D CarrierSvcBindHelper: onPackageModified: net.kravos.tv
+1525:11-28 20:46:00.507  1049  1348 D ImsResolver: maybeAddedImsService, packageName: net.kravos.tv
+4267:11-28 20:46:04.287  1049  1049 D CarrierSvcBindHelper: onPackageModified: net.kravos.tv
+4270:11-28 20:46:04.294  1049  1348 D ImsResolver: maybeAddedImsService, packageName: net.kravos.tv
+4304:11-28 20:46:04.370  2655  3357 D ProfileInstaller: Installing profile for net.kravos.tv
+4988:11-28 20:46:05.595  2655  2655 D WM-RescheduleReceiver: Received intent Intent { act=android.intent.action.BOOT_COMPLETED flg=0x89000010 cmp=net.kravos.tv/androidx.work.impl.background.systemalarm.RescheduleReceiver (has extras) }
+5412:11-28 20:46:06.123  1587  1587 I AiAiEcho: AppFetcherImplV2 updateApps package:[net.kravos.tv], userId:[0], reason:[package is added.].
+5663:11-28 20:46:06.460  1587  1587 I AiAiEcho: AppFetcherImpl onPackageChanged net.kravos.tv.
+5673:11-28 20:46:06.486  1587  2664 I AiAiEcho: AppIndexer Package:[net.kravos.tv] UserProfile:[0] Enabled:[true].
+5674:11-28 20:46:06.486  1587  2664 I AiAiEcho: AppFetcherImplV2 updateApps package:[net.kravos.tv], userId:[0], reason:[package is updated.].
+6903:11-28 20:46:08.126  3815  3815 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+6910:11-28 20:46:08.140  3815  3815 I AndroidRuntime: Using default boot image
+6911:11-28 20:46:08.140  3815  3815 I AndroidRuntime: Leaving lock profiling enabled
+6962:11-28 20:46:08.362  3815  3815 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+7829:11-28 20:46:09.543  2655  2681 W net.kravos.tv: Cleared Reference was only reachable from finalizer (only reported once)
+7851:11-28 20:46:09.625  3815  3815 D AndroidRuntime: Shutting down VM
+7969:11-28 20:46:09.883  1587  1587 I AiAiEcho: AppFetcherImpl onPackageChanged net.kravos.tv.
+7971:11-28 20:46:09.884  1587  3581 I AiAiEcho: AppIndexer Package:[net.kravos.tv] UserProfile:[0] Enabled:[true].
+7972:11-28 20:46:09.885  1587  3581 I AiAiEcho: AppFetcherImplV2 updateApps package:[net.kravos.tv], userId:[0], reason:[package is updated.].
+9198:11-28 20:46:11.598  1448  3901 I BlockstoreStorage: Clearing Blockstore Data for package net.kravos.tv [CONTEXT service_id=258 ]
+9845:11-28 20:46:12.756  4221  4221 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+9847:11-28 20:46:12.761  4221  4221 I AndroidRuntime: Using default boot image
+9848:11-28 20:46:12.761  4221  4221 I AndroidRuntime: Leaving lock profiling enabled
+9927:11-28 20:46:12.895  4221  4221 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+10542:11-28 20:46:14.170  4221  4221 D AndroidRuntime: Shutting down VM
+16073:11-28 20:46:17.230  4512  4512 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+16074:11-28 20:46:17.250  4512  4512 I AndroidRuntime: Using default boot image
+16075:11-28 20:46:17.250  4512  4512 I AndroidRuntime: Leaving lock profiling enabled
+16225:11-28 20:46:17.454  4512  4512 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+16835:11-28 20:46:18.532  4512  4512 D AndroidRuntime: Shutting down VM
+17958:11-28 20:46:21.565  4648  4648 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+17959:11-28 20:46:21.575  4648  4648 I AndroidRuntime: Using default boot image
+17960:11-28 20:46:21.575  4648  4648 I AndroidRuntime: Leaving lock profiling enabled
+17973:11-28 20:46:21.734  4648  4648 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+18098:11-28 20:46:22.799  4648  4648 D AndroidRuntime: Shutting down VM
+19199:11-28 20:46:25.755  4715  4715 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+19201:11-28 20:46:25.761  4715  4715 I AndroidRuntime: Using default boot image
+19202:11-28 20:46:25.762  4715  4715 I AndroidRuntime: Leaving lock profiling enabled
+19229:11-28 20:46:25.980  4715  4715 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+19586:11-28 20:46:27.066  4715  4715 D AndroidRuntime: Shutting down VM
+21215:11-28 20:46:30.071  4868  4868 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+21218:11-28 20:46:30.081  4868  4868 I AndroidRuntime: Using default boot image
+21219:11-28 20:46:30.081  4868  4868 I AndroidRuntime: Leaving lock profiling enabled
+21294:11-28 20:46:30.275  4868  4868 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+22992:11-28 20:46:31.333  4868  4868 D AndroidRuntime: Shutting down VM
+27893:11-28 20:46:34.424  5274  5274 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+27894:11-28 20:46:34.428  5274  5274 I AndroidRuntime: Using default boot image
+27895:11-28 20:46:34.428  5274  5274 I AndroidRuntime: Leaving lock profiling enabled
+28988:11-28 20:46:34.683  5274  5274 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+31282:11-28 20:46:35.891  5274  5274 D AndroidRuntime: Shutting down VM
+33236:11-28 20:46:38.884  5419  5419 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+33252:11-28 20:46:38.890  5419  5419 I AndroidRuntime: Using default boot image
+33253:11-28 20:46:38.890  5419  5419 I AndroidRuntime: Leaving lock profiling enabled
+33584:11-28 20:46:39.039  5419  5419 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+34301:11-28 20:46:40.088  5419  5419 D AndroidRuntime: Shutting down VM
+35240:11-28 20:46:43.081  5755  5755 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+35241:11-28 20:46:43.087  5755  5755 I AndroidRuntime: Using default boot image
+35242:11-28 20:46:43.087  5755  5755 I AndroidRuntime: Leaving lock profiling enabled
+35256:11-28 20:46:43.181  5755  5755 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+35341:11-28 20:46:44.220  5755  5755 D AndroidRuntime: Shutting down VM
+37686:11-28 20:46:47.194  5858  5858 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+37694:11-28 20:46:47.198  5858  5858 I AndroidRuntime: Using default boot image
+37695:11-28 20:46:47.198  5858  5858 I AndroidRuntime: Leaving lock profiling enabled
+37845:11-28 20:46:47.345  5858  5858 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+38057:11-28 20:46:48.434  5858  5858 D AndroidRuntime: Shutting down VM
+38471:11-28 20:46:51.378  6063  6063 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+38472:11-28 20:46:51.383  6063  6063 I AndroidRuntime: Using default boot image
+38473:11-28 20:46:51.383  6063  6063 I AndroidRuntime: Leaving lock profiling enabled
+38486:11-28 20:46:51.470  6063  6063 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+38549:11-28 20:46:52.516  6063  6063 D AndroidRuntime: Shutting down VM
+40758:11-28 20:46:55.470  6117  6117 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+40779:11-28 20:46:55.476  6117  6117 I AndroidRuntime: Using default boot image
+40780:11-28 20:46:55.476  6117  6117 I AndroidRuntime: Leaving lock profiling enabled
+40899:11-28 20:46:55.569  6117  6117 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+43005:11-28 20:46:56.625  6117  6117 D AndroidRuntime: Shutting down VM
+46198:11-28 20:46:58.584  2655  2712 W net.kravos.tv: No such thread id for suspend: 18
+49297:11-28 20:46:59.570  6173  6173 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+49298:11-28 20:46:59.574  6173  6173 I AndroidRuntime: Using default boot image
+49299:11-28 20:46:59.574  6173  6173 I AndroidRuntime: Leaving lock profiling enabled
+49312:11-28 20:46:59.658  6173  6173 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+49386:11-28 20:47:00.691  6173  6173 D AndroidRuntime: Shutting down VM
+49487:11-28 20:47:03.610  6192  6192 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+49488:11-28 20:47:03.614  6192  6192 I AndroidRuntime: Using default boot image
+49489:11-28 20:47:03.614  6192  6192 I AndroidRuntime: Leaving lock profiling enabled
+49502:11-28 20:47:03.700  6192  6192 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+49562:11-28 20:47:04.727  6192  6192 D AndroidRuntime: Shutting down VM
+49640:11-28 20:47:07.649  6212  6212 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+49641:11-28 20:47:07.652  6212  6212 I AndroidRuntime: Using default boot image
+49642:11-28 20:47:07.652  6212  6212 I AndroidRuntime: Leaving lock profiling enabled
+49655:11-28 20:47:07.736  6212  6212 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+49755:11-28 20:47:08.763  6212  6212 D AndroidRuntime: Shutting down VM
+49837:11-28 20:47:11.682  6243  6243 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+49838:11-28 20:47:11.686  6243  6243 I AndroidRuntime: Using default boot image
+49839:11-28 20:47:11.686  6243  6243 I AndroidRuntime: Leaving lock profiling enabled
+49853:11-28 20:47:11.776  6243  6243 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+49914:11-28 20:47:12.801  6243  6243 D AndroidRuntime: Shutting down VM
+50005:11-28 20:47:15.718  6260  6260 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+50006:11-28 20:47:15.722  6260  6260 I AndroidRuntime: Using default boot image
+50007:11-28 20:47:15.722  6260  6260 I AndroidRuntime: Leaving lock profiling enabled
+50020:11-28 20:47:15.808  6260  6260 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+50091:11-28 20:47:16.846  6260  6260 D AndroidRuntime: Shutting down VM
+50643:11-28 20:47:19.802  6308  6308 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+50644:11-28 20:47:19.809  6308  6308 I AndroidRuntime: Using default boot image
+50645:11-28 20:47:19.809  6308  6308 I AndroidRuntime: Leaving lock profiling enabled
+50682:11-28 20:47:20.052  6308  6308 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+50775:11-28 20:47:21.115  6308  6308 D AndroidRuntime: Shutting down VM
+50876:11-28 20:47:24.079  6332  6332 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+50877:11-28 20:47:24.082  6332  6332 I AndroidRuntime: Using default boot image
+50878:11-28 20:47:24.082  6332  6332 I AndroidRuntime: Leaving lock profiling enabled
+50891:11-28 20:47:24.165  6332  6332 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+50954:11-28 20:47:25.197  6332  6332 D AndroidRuntime: Shutting down VM
+51042:11-28 20:47:28.116  6353  6353 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+51043:11-28 20:47:28.120  6353  6353 I AndroidRuntime: Using default boot image
+51044:11-28 20:47:28.120  6353  6353 I AndroidRuntime: Leaving lock profiling enabled
+51057:11-28 20:47:28.204  6353  6353 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+51115:11-28 20:47:29.232  6353  6353 D AndroidRuntime: Shutting down VM
+51204:11-28 20:47:32.154  6371  6371 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+51205:11-28 20:47:32.158  6371  6371 I AndroidRuntime: Using default boot image
+51206:11-28 20:47:32.158  6371  6371 I AndroidRuntime: Leaving lock profiling enabled
+51219:11-28 20:47:32.241  6371  6371 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+51266:11-28 20:47:33.265  6371  6371 D AndroidRuntime: Shutting down VM
+51350:11-28 20:47:36.182  6388  6388 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+51351:11-28 20:47:36.185  6388  6388 I AndroidRuntime: Using default boot image
+51352:11-28 20:47:36.185  6388  6388 I AndroidRuntime: Leaving lock profiling enabled
+51366:11-28 20:47:36.275  6388  6388 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+51520:11-28 20:47:37.319  6388  6388 D AndroidRuntime: Shutting down VM
+51536:11-28 20:47:40.236  6405  6405 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+51537:11-28 20:47:40.239  6405  6405 I AndroidRuntime: Using default boot image
+51538:11-28 20:47:40.239  6405  6405 I AndroidRuntime: Leaving lock profiling enabled
+51551:11-28 20:47:40.325  6405  6405 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+51607:11-28 20:47:41.350  6405  6405 D AndroidRuntime: Shutting down VM
+51682:11-28 20:47:44.265  6423  6423 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+51683:11-28 20:47:44.269  6423  6423 I AndroidRuntime: Using default boot image
+51684:11-28 20:47:44.269  6423  6423 I AndroidRuntime: Leaving lock profiling enabled
+51698:11-28 20:47:44.357  6423  6423 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+51759:11-28 20:47:45.387  6423  6423 D AndroidRuntime: Shutting down VM
+51827:11-28 20:47:48.312  6441  6441 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+51828:11-28 20:47:48.316  6441  6441 I AndroidRuntime: Using default boot image
+51829:11-28 20:47:48.316  6441  6441 I AndroidRuntime: Leaving lock profiling enabled
+51842:11-28 20:47:48.401  6441  6441 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+51895:11-28 20:47:49.429  6441  6441 D AndroidRuntime: Shutting down VM
+51985:11-28 20:47:52.350  6462  6462 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+51986:11-28 20:47:52.354  6462  6462 I AndroidRuntime: Using default boot image
+51987:11-28 20:47:52.354  6462  6462 I AndroidRuntime: Leaving lock profiling enabled
+52000:11-28 20:47:52.437  6462  6462 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+52060:11-28 20:47:53.468  6462  6462 D AndroidRuntime: Shutting down VM
+52127:11-28 20:47:56.388  6478  6478 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+52128:11-28 20:47:56.392  6478  6478 I AndroidRuntime: Using default boot image
+52129:11-28 20:47:56.392  6478  6478 I AndroidRuntime: Leaving lock profiling enabled
+52142:11-28 20:47:56.474  6478  6478 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+52200:11-28 20:47:57.503  6478  6478 D AndroidRuntime: Shutting down VM
+52560:11-28 20:48:00.425  6498  6498 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+52561:11-28 20:48:00.429  6498  6498 I AndroidRuntime: Using default boot image
+52562:11-28 20:48:00.429  6498  6498 I AndroidRuntime: Leaving lock profiling enabled
+52575:11-28 20:48:00.515  6498  6498 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+52638:11-28 20:48:01.550  6498  6498 D AndroidRuntime: Shutting down VM
+52761:11-28 20:48:04.470  6528  6528 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+52762:11-28 20:48:04.474  6528  6528 I AndroidRuntime: Using default boot image
+52763:11-28 20:48:04.474  6528  6528 I AndroidRuntime: Leaving lock profiling enabled
+52776:11-28 20:48:04.558  6528  6528 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+52830:11-28 20:48:05.581  6528  6528 D AndroidRuntime: Shutting down VM
+52908:11-28 20:48:08.501  6544  6544 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+52909:11-28 20:48:08.504  6544  6544 I AndroidRuntime: Using default boot image
+52910:11-28 20:48:08.504  6544  6544 I AndroidRuntime: Leaving lock profiling enabled
+52923:11-28 20:48:08.591  6544  6544 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+52970:11-28 20:48:09.611  6544  6544 D AndroidRuntime: Shutting down VM
+53051:11-28 20:48:12.531  6562  6562 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+53052:11-28 20:48:12.535  6562  6562 I AndroidRuntime: Using default boot image
+53053:11-28 20:48:12.535  6562  6562 I AndroidRuntime: Leaving lock profiling enabled
+53066:11-28 20:48:12.618  6562  6562 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+53112:11-28 20:48:13.647  6562  6562 D AndroidRuntime: Shutting down VM
+53203:11-28 20:48:16.564  6578  6578 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+53204:11-28 20:48:16.568  6578  6578 I AndroidRuntime: Using default boot image
+53205:11-28 20:48:16.568  6578  6578 I AndroidRuntime: Leaving lock profiling enabled
+53218:11-28 20:48:16.653  6578  6578 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+53264:11-28 20:48:17.675  6578  6578 D AndroidRuntime: Shutting down VM
+53577:11-28 20:48:20.601  6624  6624 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+53578:11-28 20:48:20.605  6624  6624 I AndroidRuntime: Using default boot image
+53579:11-28 20:48:20.605  6624  6624 I AndroidRuntime: Leaving lock profiling enabled
+53592:11-28 20:48:20.691  6624  6624 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+53639:11-28 20:48:21.715  6624  6624 D AndroidRuntime: Shutting down VM
+53713:11-28 20:48:24.639  6640  6640 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+53714:11-28 20:48:24.643  6640  6640 I AndroidRuntime: Using default boot image
+53715:11-28 20:48:24.643  6640  6640 I AndroidRuntime: Leaving lock profiling enabled
+53728:11-28 20:48:24.727  6640  6640 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+53775:11-28 20:48:25.757  6640  6640 D AndroidRuntime: Shutting down VM
+53849:11-28 20:48:28.687  6656  6656 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+53850:11-28 20:48:28.691  6656  6656 I AndroidRuntime: Using default boot image
+53851:11-28 20:48:28.691  6656  6656 I AndroidRuntime: Leaving lock profiling enabled
+53864:11-28 20:48:28.776  6656  6656 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+53911:11-28 20:48:29.794  6656  6656 D AndroidRuntime: Shutting down VM
+53988:11-28 20:48:32.718  6672  6672 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+53989:11-28 20:48:32.722  6672  6672 I AndroidRuntime: Using default boot image
+53990:11-28 20:48:32.722  6672  6672 I AndroidRuntime: Leaving lock profiling enabled
+54003:11-28 20:48:32.807  6672  6672 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+54051:11-28 20:48:33.832  6672  6672 D AndroidRuntime: Shutting down VM
+54126:11-28 20:48:36.751  6688  6688 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+54127:11-28 20:48:36.755  6688  6688 I AndroidRuntime: Using default boot image
+54128:11-28 20:48:36.755  6688  6688 I AndroidRuntime: Leaving lock profiling enabled
+54141:11-28 20:48:36.839  6688  6688 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+54188:11-28 20:48:37.869  6688  6688 D AndroidRuntime: Shutting down VM
+54264:11-28 20:48:40.801  6707  6707 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+54265:11-28 20:48:40.806  6707  6707 I AndroidRuntime: Using default boot image
+54266:11-28 20:48:40.807  6707  6707 I AndroidRuntime: Leaving lock profiling enabled
+54310:11-28 20:48:40.911  6707  6707 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+54419:11-28 20:48:41.951  6707  6707 D AndroidRuntime: Shutting down VM
+54484:11-28 20:48:44.870  6738  6738 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+54485:11-28 20:48:44.873  6738  6738 I AndroidRuntime: Using default boot image
+54486:11-28 20:48:44.873  6738  6738 I AndroidRuntime: Leaving lock profiling enabled
+54499:11-28 20:48:44.958  6738  6738 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+54546:11-28 20:48:45.981  6738  6738 D AndroidRuntime: Shutting down VM
+54621:11-28 20:48:48.897  6755  6755 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+54622:11-28 20:48:48.901  6755  6755 I AndroidRuntime: Using default boot image
+54623:11-28 20:48:48.901  6755  6755 I AndroidRuntime: Leaving lock profiling enabled
+54638:11-28 20:48:48.992  6755  6755 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+54691:11-28 20:48:50.018  6755  6755 D AndroidRuntime: Shutting down VM
+54757:11-28 20:48:52.937  6772  6772 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+54758:11-28 20:48:52.941  6772  6772 I AndroidRuntime: Using default boot image
+54759:11-28 20:48:52.941  6772  6772 I AndroidRuntime: Leaving lock profiling enabled
+54773:11-28 20:48:53.029  6772  6772 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+54829:11-28 20:48:54.058  6772  6772 D AndroidRuntime: Shutting down VM
+54897:11-28 20:48:56.982  6795  6795 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+54898:11-28 20:48:56.986  6795  6795 I AndroidRuntime: Using default boot image
+54899:11-28 20:48:56.986  6795  6795 I AndroidRuntime: Leaving lock profiling enabled
+54912:11-28 20:48:57.069  6795  6795 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+54959:11-28 20:48:58.099  6795  6795 D AndroidRuntime: Shutting down VM
+55042:11-28 20:49:01.018  6811  6811 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+55043:11-28 20:49:01.022  6811  6811 I AndroidRuntime: Using default boot image
+55044:11-28 20:49:01.022  6811  6811 I AndroidRuntime: Leaving lock profiling enabled
+55057:11-28 20:49:01.104  6811  6811 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+55112:11-28 20:49:02.128  6811  6811 D AndroidRuntime: Shutting down VM
+55181:11-28 20:49:05.047  6828  6828 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+55182:11-28 20:49:05.050  6828  6828 I AndroidRuntime: Using default boot image
+55183:11-28 20:49:05.050  6828  6828 I AndroidRuntime: Leaving lock profiling enabled
+55196:11-28 20:49:05.132  6828  6828 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+55242:11-28 20:49:06.160  6828  6828 D AndroidRuntime: Shutting down VM
+55318:11-28 20:49:09.082  6844  6844 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+55319:11-28 20:49:09.086  6844  6844 I AndroidRuntime: Using default boot image
+55320:11-28 20:49:09.086  6844  6844 I AndroidRuntime: Leaving lock profiling enabled
+55333:11-28 20:49:09.170  6844  6844 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+55389:11-28 20:49:10.200  6844  6844 D AndroidRuntime: Shutting down VM
+55455:11-28 20:49:13.127  6861  6861 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+55456:11-28 20:49:13.131  6861  6861 I AndroidRuntime: Using default boot image
+55457:11-28 20:49:13.131  6861  6861 I AndroidRuntime: Leaving lock profiling enabled
+55471:11-28 20:49:13.221  6861  6861 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+55526:11-28 20:49:14.244  6861  6861 D AndroidRuntime: Shutting down VM
+55592:11-28 20:49:17.167  6878  6878 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+55593:11-28 20:49:17.171  6878  6878 I AndroidRuntime: Using default boot image
+55594:11-28 20:49:17.171  6878  6878 I AndroidRuntime: Leaving lock profiling enabled
+55607:11-28 20:49:17.254  6878  6878 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+55663:11-28 20:49:18.282  6878  6878 D AndroidRuntime: Shutting down VM
+55741:11-28 20:49:21.204  6895  6895 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+55742:11-28 20:49:21.208  6895  6895 I AndroidRuntime: Using default boot image
+55743:11-28 20:49:21.208  6895  6895 I AndroidRuntime: Leaving lock profiling enabled
+55756:11-28 20:49:21.291  6895  6895 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+55812:11-28 20:49:22.310  6895  6895 D AndroidRuntime: Shutting down VM
+55876:11-28 20:49:25.226  6912  6912 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+55877:11-28 20:49:25.230  6912  6912 I AndroidRuntime: Using default boot image
+55878:11-28 20:49:25.230  6912  6912 I AndroidRuntime: Leaving lock profiling enabled
+55913:11-28 20:49:25.322  6912  6912 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+55974:11-28 20:49:26.347  6912  6912 D AndroidRuntime: Shutting down VM
+56035:11-28 20:49:29.263  6931  6931 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+56036:11-28 20:49:29.266  6931  6931 I AndroidRuntime: Using default boot image
+56037:11-28 20:49:29.266  6931  6931 I AndroidRuntime: Leaving lock profiling enabled
+56050:11-28 20:49:29.349  6931  6931 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+56107:11-28 20:49:30.379  6931  6931 D AndroidRuntime: Shutting down VM
+56175:11-28 20:49:33.294  6948  6948 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+56176:11-28 20:49:33.297  6948  6948 I AndroidRuntime: Using default boot image
+56177:11-28 20:49:33.297  6948  6948 I AndroidRuntime: Leaving lock profiling enabled
+56191:11-28 20:49:33.389  6948  6948 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+56250:11-28 20:49:34.414  6948  6948 D AndroidRuntime: Shutting down VM
+56354:11-28 20:49:37.331  6966  6966 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+56355:11-28 20:49:37.335  6966  6966 I AndroidRuntime: Using default boot image
+56356:11-28 20:49:37.335  6966  6966 I AndroidRuntime: Leaving lock profiling enabled
+56369:11-28 20:49:37.418  6966  6966 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+56424:11-28 20:49:38.444  6966  6966 D AndroidRuntime: Shutting down VM
+56492:11-28 20:49:41.361  6983  6983 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+56493:11-28 20:49:41.365  6983  6983 I AndroidRuntime: Using default boot image
+56494:11-28 20:49:41.365  6983  6983 I AndroidRuntime: Leaving lock profiling enabled
+56507:11-28 20:49:41.447  6983  6983 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+56565:11-28 20:49:42.470  6983  6983 D AndroidRuntime: Shutting down VM
+56631:11-28 20:49:45.387  6999  6999 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+56632:11-28 20:49:45.390  6999  6999 I AndroidRuntime: Using default boot image
+56633:11-28 20:49:45.390  6999  6999 I AndroidRuntime: Leaving lock profiling enabled
+56646:11-28 20:49:45.472  6999  6999 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+56692:11-28 20:49:46.496  6999  6999 D AndroidRuntime: Shutting down VM
+56766:11-28 20:49:49.412  7015  7015 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+56767:11-28 20:49:49.415  7015  7015 I AndroidRuntime: Using default boot image
+56768:11-28 20:49:49.415  7015  7015 I AndroidRuntime: Leaving lock profiling enabled
+56781:11-28 20:49:49.498  7015  7015 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+56827:11-28 20:49:50.517  7015  7015 D AndroidRuntime: Shutting down VM
+56904:11-28 20:49:53.476  7033  7033 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+56905:11-28 20:49:53.480  7033  7033 I AndroidRuntime: Using default boot image
+56906:11-28 20:49:53.480  7033  7033 I AndroidRuntime: Leaving lock profiling enabled
+56919:11-28 20:49:53.564  7033  7033 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+56964:11-28 20:49:54.580  7033  7033 D AndroidRuntime: Shutting down VM
+57040:11-28 20:49:57.497  7049  7049 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+57041:11-28 20:49:57.501  7049  7049 I AndroidRuntime: Using default boot image
+57042:11-28 20:49:57.501  7049  7049 I AndroidRuntime: Leaving lock profiling enabled
+57055:11-28 20:49:57.587  7049  7049 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+57101:11-28 20:49:58.609  7049  7049 D AndroidRuntime: Shutting down VM
+57184:11-28 20:50:01.530  7066  7066 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+57185:11-28 20:50:01.533  7066  7066 I AndroidRuntime: Using default boot image
+57186:11-28 20:50:01.533  7066  7066 I AndroidRuntime: Leaving lock profiling enabled
+57199:11-28 20:50:01.616  7066  7066 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+57250:11-28 20:50:02.643  7066  7066 D AndroidRuntime: Shutting down VM
+57321:11-28 20:50:05.560  7082  7082 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+57322:11-28 20:50:05.564  7082  7082 I AndroidRuntime: Using default boot image
+57323:11-28 20:50:05.564  7082  7082 I AndroidRuntime: Leaving lock profiling enabled
+57336:11-28 20:50:05.648  7082  7082 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+57391:11-28 20:50:06.674  7082  7082 D AndroidRuntime: Shutting down VM
+57458:11-28 20:50:09.598  7098  7098 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+57459:11-28 20:50:09.602  7098  7098 I AndroidRuntime: Using default boot image
+57460:11-28 20:50:09.602  7098  7098 I AndroidRuntime: Leaving lock profiling enabled
+57473:11-28 20:50:09.686  7098  7098 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+57527:11-28 20:50:10.718  7098  7098 D AndroidRuntime: Shutting down VM
+57595:11-28 20:50:13.636  7115  7115 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+57596:11-28 20:50:13.639  7115  7115 I AndroidRuntime: Using default boot image
+57597:11-28 20:50:13.639  7115  7115 I AndroidRuntime: Leaving lock profiling enabled
+57610:11-28 20:50:13.724  7115  7115 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+57655:11-28 20:50:14.749  7115  7115 D AndroidRuntime: Shutting down VM
+57779:11-28 20:50:17.668  7136  7136 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+57780:11-28 20:50:17.672  7136  7136 I AndroidRuntime: Using default boot image
+57781:11-28 20:50:17.672  7136  7136 I AndroidRuntime: Leaving lock profiling enabled
+57794:11-28 20:50:17.755  7136  7136 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+57839:11-28 20:50:18.781  7136  7136 D AndroidRuntime: Shutting down VM
+57975:11-28 20:50:21.705  7166  7166 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+57976:11-28 20:50:21.709  7166  7166 I AndroidRuntime: Using default boot image
+57977:11-28 20:50:21.709  7166  7166 I AndroidRuntime: Leaving lock profiling enabled
+57990:11-28 20:50:21.793  7166  7166 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+58036:11-28 20:50:22.818  7166  7166 D AndroidRuntime: Shutting down VM
+58122:11-28 20:50:25.739  7182  7182 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+58123:11-28 20:50:25.743  7182  7182 I AndroidRuntime: Using default boot image
+58124:11-28 20:50:25.743  7182  7182 I AndroidRuntime: Leaving lock profiling enabled
+58137:11-28 20:50:25.827  7182  7182 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+58194:11-28 20:50:26.850  7182  7182 D AndroidRuntime: Shutting down VM
+58258:11-28 20:50:29.771  7199  7199 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+58259:11-28 20:50:29.775  7199  7199 I AndroidRuntime: Using default boot image
+58260:11-28 20:50:29.775  7199  7199 I AndroidRuntime: Leaving lock profiling enabled
+58273:11-28 20:50:29.859  7199  7199 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+58346:11-28 20:50:30.884  7199  7199 D AndroidRuntime: Shutting down VM
+58421:11-28 20:50:33.802  7216  7216 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+58422:11-28 20:50:33.805  7216  7216 I AndroidRuntime: Using default boot image
+58423:11-28 20:50:33.805  7216  7216 I AndroidRuntime: Leaving lock profiling enabled
+58436:11-28 20:50:33.889  7216  7216 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+58487:11-28 20:50:34.911  7216  7216 D AndroidRuntime: Shutting down VM
+58560:11-28 20:50:37.829  7232  7232 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+58561:11-28 20:50:37.832  7232  7232 I AndroidRuntime: Using default boot image
+58562:11-28 20:50:37.832  7232  7232 I AndroidRuntime: Leaving lock profiling enabled
+58576:11-28 20:50:37.919  7232  7232 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+58623:11-28 20:50:38.945  7232  7232 D AndroidRuntime: Shutting down VM
+58697:11-28 20:50:41.867  7248  7248 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+58698:11-28 20:50:41.871  7248  7248 I AndroidRuntime: Using default boot image
+58699:11-28 20:50:41.871  7248  7248 I AndroidRuntime: Leaving lock profiling enabled
+58712:11-28 20:50:41.954  7248  7248 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+58757:11-28 20:50:42.974  7248  7248 D AndroidRuntime: Shutting down VM
+58841:11-28 20:50:45.892  7271  7271 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+58842:11-28 20:50:45.896  7271  7271 I AndroidRuntime: Using default boot image
+58843:11-28 20:50:45.896  7271  7271 I AndroidRuntime: Leaving lock profiling enabled
+58856:11-28 20:50:45.980  7271  7271 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+58905:11-28 20:50:47.002  7271  7271 D AndroidRuntime: Shutting down VM
+58981:11-28 20:50:49.920  7287  7287 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+58982:11-28 20:50:49.924  7287  7287 I AndroidRuntime: Using default boot image
+58983:11-28 20:50:49.924  7287  7287 I AndroidRuntime: Leaving lock profiling enabled
+58996:11-28 20:50:50.009  7287  7287 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+59055:11-28 20:50:51.037  7287  7287 D AndroidRuntime: Shutting down VM
+59120:11-28 20:50:53.956  7308  7308 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+59121:11-28 20:50:53.960  7308  7308 I AndroidRuntime: Using default boot image
+59122:11-28 20:50:53.960  7308  7308 I AndroidRuntime: Leaving lock profiling enabled
+59135:11-28 20:50:54.044  7308  7308 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+59187:11-28 20:50:55.068  7308  7308 D AndroidRuntime: Shutting down VM
+59259:11-28 20:50:57.986  7324  7324 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+59260:11-28 20:50:57.990  7324  7324 I AndroidRuntime: Using default boot image
+59261:11-28 20:50:57.990  7324  7324 I AndroidRuntime: Leaving lock profiling enabled
+59274:11-28 20:50:58.076  7324  7324 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+59334:11-28 20:50:59.112  7324  7324 D AndroidRuntime: Shutting down VM
+59412:11-28 20:51:02.033  7341  7341 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+59413:11-28 20:51:02.036  7341  7341 I AndroidRuntime: Using default boot image
+59414:11-28 20:51:02.036  7341  7341 I AndroidRuntime: Leaving lock profiling enabled
+59428:11-28 20:51:02.125  7341  7341 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+60632:11-28 20:51:03.147  7341  7341 D AndroidRuntime: Shutting down VM
+60698:11-28 20:51:06.072  7383  7383 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+60699:11-28 20:51:06.076  7383  7383 I AndroidRuntime: Using default boot image
+60700:11-28 20:51:06.076  7383  7383 I AndroidRuntime: Leaving lock profiling enabled
+60713:11-28 20:51:06.159  7383  7383 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+60758:11-28 20:51:07.181  7383  7383 D AndroidRuntime: Shutting down VM
+60836:11-28 20:51:10.102  7399  7399 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+60837:11-28 20:51:10.106  7399  7399 I AndroidRuntime: Using default boot image
+60838:11-28 20:51:10.106  7399  7399 I AndroidRuntime: Leaving lock profiling enabled
+60852:11-28 20:51:10.192  7399  7399 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+60901:11-28 20:51:11.214  7399  7399 D AndroidRuntime: Shutting down VM
+60984:11-28 20:51:14.131  7415  7415 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+60985:11-28 20:51:14.134  7415  7415 I AndroidRuntime: Using default boot image
+60986:11-28 20:51:14.135  7415  7415 I AndroidRuntime: Leaving lock profiling enabled
+61000:11-28 20:51:14.219  7415  7415 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+61059:11-28 20:51:15.246  7415  7415 D AndroidRuntime: Shutting down VM
+61122:11-28 20:51:18.170  7433  7433 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+61123:11-28 20:51:18.174  7433  7433 I AndroidRuntime: Using default boot image
+61124:11-28 20:51:18.174  7433  7433 I AndroidRuntime: Leaving lock profiling enabled
+61137:11-28 20:51:18.259  7433  7433 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+61193:11-28 20:51:19.282  7433  7433 D AndroidRuntime: Shutting down VM
+61260:11-28 20:51:22.203  7450  7450 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+61261:11-28 20:51:22.207  7450  7450 I AndroidRuntime: Using default boot image
+61262:11-28 20:51:22.207  7450  7450 I AndroidRuntime: Leaving lock profiling enabled
+61275:11-28 20:51:22.290  7450  7450 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+61325:11-28 20:51:23.309  7450  7450 D AndroidRuntime: Shutting down VM
+61396:11-28 20:51:26.230  7468  7468 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+61397:11-28 20:51:26.234  7468  7468 I AndroidRuntime: Using default boot image
+61398:11-28 20:51:26.234  7468  7468 I AndroidRuntime: Leaving lock profiling enabled
+61412:11-28 20:51:26.321  7468  7468 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+61470:11-28 20:51:27.347  7468  7468 D AndroidRuntime: Shutting down VM
+61531:11-28 20:51:30.268  7484  7484 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+61532:11-28 20:51:30.272  7484  7484 I AndroidRuntime: Using default boot image
+61533:11-28 20:51:30.272  7484  7484 I AndroidRuntime: Leaving lock profiling enabled
+61546:11-28 20:51:30.356  7484  7484 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+61615:11-28 20:51:31.389  7484  7484 D AndroidRuntime: Shutting down VM
+61681:11-28 20:51:34.308  7502  7502 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+61682:11-28 20:51:34.312  7502  7502 I AndroidRuntime: Using default boot image
+61683:11-28 20:51:34.312  7502  7502 I AndroidRuntime: Leaving lock profiling enabled
+61696:11-28 20:51:34.396  7502  7502 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+61758:11-28 20:51:35.426  7502  7502 D AndroidRuntime: Shutting down VM
+61823:11-28 20:51:38.351  7519  7519 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+61824:11-28 20:51:38.354  7519  7519 I AndroidRuntime: Using default boot image
+61825:11-28 20:51:38.355  7519  7519 I AndroidRuntime: Leaving lock profiling enabled
+61838:11-28 20:51:38.442  7519  7519 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+61884:11-28 20:51:39.464  7519  7519 D AndroidRuntime: Shutting down VM
+61961:11-28 20:51:42.390  7536  7536 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+61962:11-28 20:51:42.394  7536  7536 I AndroidRuntime: Using default boot image
+61963:11-28 20:51:42.394  7536  7536 I AndroidRuntime: Leaving lock profiling enabled
+61976:11-28 20:51:42.477  7536  7536 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+62033:11-28 20:51:43.499  7536  7536 D AndroidRuntime: Shutting down VM
+62098:11-28 20:51:46.421  7554  7554 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+62099:11-28 20:51:46.424  7554  7554 I AndroidRuntime: Using default boot image
+62100:11-28 20:51:46.424  7554  7554 I AndroidRuntime: Leaving lock profiling enabled
+62113:11-28 20:51:46.509  7554  7554 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+62229:11-28 20:51:47.555  7554  7554 D AndroidRuntime: Shutting down VM
+62239:11-28 20:51:50.493  7570  7570 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+62240:11-28 20:51:50.496  7570  7570 I AndroidRuntime: Using default boot image
+62241:11-28 20:51:50.496  7570  7570 I AndroidRuntime: Leaving lock profiling enabled
+62254:11-28 20:51:50.579  7570  7570 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+62304:11-28 20:51:51.612  7570  7570 D AndroidRuntime: Shutting down VM
+62374:11-28 20:51:54.530  7586  7586 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+62375:11-28 20:51:54.534  7586  7586 I AndroidRuntime: Using default boot image
+62376:11-28 20:51:54.534  7586  7586 I AndroidRuntime: Leaving lock profiling enabled
+62389:11-28 20:51:54.619  7586  7586 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+62435:11-28 20:51:55.646  7586  7586 D AndroidRuntime: Shutting down VM
+62511:11-28 20:51:58.570  7602  7602 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+62512:11-28 20:51:58.574  7602  7602 I AndroidRuntime: Using default boot image
+62513:11-28 20:51:58.574  7602  7602 I AndroidRuntime: Leaving lock profiling enabled
+62527:11-28 20:51:58.664  7602  7602 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+62572:11-28 20:51:59.684  7602  7602 D AndroidRuntime: Shutting down VM
+62655:11-28 20:52:02.612  7619  7619 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+62656:11-28 20:52:02.616  7619  7619 I AndroidRuntime: Using default boot image
+62657:11-28 20:52:02.616  7619  7619 I AndroidRuntime: Leaving lock profiling enabled
+62670:11-28 20:52:02.700  7619  7619 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+62809:11-28 20:52:03.729  7619  7619 D AndroidRuntime: Shutting down VM
+64526:11-28 20:52:06.693  7731  7731 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+64527:11-28 20:52:06.696  7731  7731 I AndroidRuntime: Using default boot image
+64528:11-28 20:52:06.696  7731  7731 I AndroidRuntime: Leaving lock profiling enabled
+64541:11-28 20:52:06.794  7731  7731 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+64607:11-28 20:52:07.818  7731  7731 D AndroidRuntime: Shutting down VM
+64779:11-28 20:52:10.741  7762  7762 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+64780:11-28 20:52:10.745  7762  7762 I AndroidRuntime: Using default boot image
+64781:11-28 20:52:10.745  7762  7762 I AndroidRuntime: Leaving lock profiling enabled
+64794:11-28 20:52:10.852  7762  7762 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+64850:11-28 20:52:11.882  7762  7762 D AndroidRuntime: Shutting down VM
+64981:11-28 20:52:18.978  7796  7796 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+64982:11-28 20:52:18.981  7796  7796 I AndroidRuntime: Using default boot image
+64983:11-28 20:52:18.982  7796  7796 I AndroidRuntime: Leaving lock profiling enabled
+64996:11-28 20:52:19.068  7796  7796 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+65060:11-28 20:52:20.098  7796  7796 D AndroidRuntime: Shutting down VM
+65135:11-28 20:52:28.691  7830  7830 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+65136:11-28 20:52:28.695  7830  7830 I AndroidRuntime: Using default boot image
+65137:11-28 20:52:28.695  7830  7830 I AndroidRuntime: Leaving lock profiling enabled
+65152:11-28 20:52:28.789  7830  7830 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+65199:11-28 20:52:29.813  7830  7830 D AndroidRuntime: Shutting down VM
+65390:11-28 20:52:57.945   520  2228 I WindowManager: finishDrawing of orientation change: Window{58add34 u0 net.kravos.tv/net.kravos.tv.ui.MainActivity} 48ms
+65393:11-28 20:52:57.947   520   542 V WindowManager:     info={id=7 t=CHANGE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{6637a77 Task{c57e1b6 #8 type=standard A=10192:net.kravos.tv}}} m=CHANGE f=NONE p=WCT{RemoteToken{36e7f1d DefaultTaskDisplayArea@131003163}} leash=Surface(name=Task=8)/@0x4a67f9b sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 640, 320) d=0 r=0->1:0},{WCT{RemoteToken{36e7f1d DefaultTaskDisplayArea@131003163}} m=CHANGE f=NONE p=WCT{RemoteToken{e352592 Display{#0 state=ON size=640x320 ROTATION_90}}} leash=Surface(name=DefaultTaskDisplayArea)/@0x66f1bac sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 640, 320) d=0 r=0->1:-1},{WCT{RemoteToken{e352592 Display{#0 state=ON size=640x320 ROTATION_90}}} m=CHANGE f=IS_DISPLAY leash=Surface(name=WindowedMagnification:0:31)/@0xda93be sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 640, 320) d=0 r=0->1:-1}]}
+65416:11-28 20:52:57.970  1514  1514 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.tv fieldId=0 fieldName=null extras=null}, true)
+65553:11-28 20:53:06.187   520   596 I WindowManager: finishDrawing of orientation change: Window{58add34 u0 net.kravos.tv/net.kravos.tv.ui.MainActivity} 33ms
+65558:11-28 20:53:06.191   520   542 V WindowManager:     info={id=8 t=CHANGE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{6637a77 Task{c57e1b6 #8 type=standard A=10192:net.kravos.tv}}} m=CHANGE f=NONE p=WCT{RemoteToken{36e7f1d DefaultTaskDisplayArea@131003163}} leash=Surface(name=Task=8)/@0x4a67f9b sb=Rect(0, 0 - 640, 320) eb=Rect(0, 0 - 320, 640) d=0 r=1->0:0},{WCT{RemoteToken{36e7f1d DefaultTaskDisplayArea@131003163}} m=CHANGE f=NONE p=WCT{RemoteToken{e352592 Display{#0 state=ON size=320x640 ROTATION_0}}} leash=Surface(name=DefaultTaskDisplayArea)/@0x66f1bac sb=Rect(0, 0 - 640, 320) eb=Rect(0, 0 - 320, 640) d=0 r=1->0:-1},{WCT{RemoteToken{e352592 Display{#0 state=ON size=320x640 ROTATION_0}}} m=CHANGE f=IS_DISPLAY leash=Surface(name=WindowedMagnification:0:31)/@0xda93be sb=Rect(0, 0 - 640, 320) eb=Rect(0, 0 - 320, 640) d=0 r=1->0:-1}]}
+65575:11-28 20:53:06.197  1514  1514 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.tv fieldId=0 fieldName=null extras=null}, true)
+65626:11-28 20:53:13.219  7891  7891 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+65627:11-28 20:53:13.223  7891  7891 I AndroidRuntime: Using default boot image
+65628:11-28 20:53:13.223  7891  7891 I AndroidRuntime: Leaving lock profiling enabled
+65641:11-28 20:53:13.307  7891  7891 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+65702:11-28 20:53:14.333  7891  7891 D AndroidRuntime: Shutting down VM
+65830:11-28 20:53:20.375  7912  7912 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+65833:11-28 20:53:20.381  7912  7912 I AndroidRuntime: Using default boot image
+65834:11-28 20:53:20.381  7912  7912 I AndroidRuntime: Leaving lock profiling enabled
+65847:11-28 20:53:20.466  7912  7912 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+65893:11-28 20:53:21.493  7912  7912 D AndroidRuntime: Shutting down VM
+65994:11-28 20:53:37.392  7957  7957 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+65995:11-28 20:53:37.396  7957  7957 I AndroidRuntime: Using default boot image
+65996:11-28 20:53:37.396  7957  7957 I AndroidRuntime: Leaving lock profiling enabled
+66009:11-28 20:53:37.481  7957  7957 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+66056:11-28 20:53:38.512  7957  7957 D AndroidRuntime: Shutting down VM
+66278:11-28 20:54:11.554  7988  7988 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+66279:11-28 20:54:11.558  7988  7988 I AndroidRuntime: Using default boot image
+66280:11-28 20:54:11.558  7988  7988 I AndroidRuntime: Leaving lock profiling enabled
+66293:11-28 20:54:11.642  7988  7988 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+66339:11-28 20:54:12.666  7988  7988 D AndroidRuntime: Shutting down VM
+66556:11-28 20:54:14.118   520   542 V WindowManager:     info={id=9 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{7a2e74d Task{c20e382 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0xac56075 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{6637a77 Task{c57e1b6 #8 type=standard A=10192:net.kravos.tv}}} m=TO_BACK f=NONE leash=Surface(name=Task=8)/@0x4a67f9b sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{cc2a8e9 token=android.os.Binder@daf4aed})/@0x5573301 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+66666:11-28 20:54:19.742  8031  8031 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+66667:11-28 20:54:19.746  8031  8031 I AndroidRuntime: Using default boot image
+66668:11-28 20:54:19.746  8031  8031 I AndroidRuntime: Leaving lock profiling enabled
+66682:11-28 20:54:19.836  8031  8031 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+66730:11-28 20:54:20.863  8031  8031 D AndroidRuntime: Shutting down VM
+66883:11-28 20:54:21.799   520   542 V WindowManager:     info={id=10 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{7a2e74d Task{c20e382 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0xac56075 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{6637a77 Task{c57e1b6 #8 type=standard A=10192:net.kravos.tv}}} m=TO_BACK f=NONE leash=Surface(name=Task=8)/@0x4a67f9b sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{cc2a8e9 token=android.os.Binder@daf4aed})/@0x5573301 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+66926:11-28 20:54:21.904  1514  1514 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000003 privateImeOptions=null actionName=SEARCH actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.tv fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=404]}, false)
+66977:11-28 20:54:21.920  2655  2655 I ImeTracker: net.kravos.tv:d51c2ce3: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT_BY_INSETS_API
+66982:11-28 20:54:21.923  1514  1514 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000003 privateImeOptions=null actionName=SEARCH actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.tv fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=404]}, true)
+66988:11-28 20:54:21.930  1514  1514 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000003 privateImeOptions=null actionName=SEARCH actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.tv fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}]}, false)
+67010:11-28 20:54:21.947  2655  2655 I ImeTracker: net.kravos.tv:678abce2: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+67018:11-28 20:54:22.024  1514  1514 I AndroidIME: AbstractIme.onActivate():86 LatinIme.onActivate() : EditorInfo = inputType=0x8001(Normal) imeOptions=0x2000003 privateImeOptions=null actionName=SEARCH actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.tv fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], IncognitoMode = false, DeviceLocked = false
+67078:11-28 20:54:22.049   520  2228 D CoreBackPreview: Window{58add34 u0 net.kravos.tv/net.kravos.tv.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@90ae963, mPriority=0, mIsAnimationCallback=false}
+67088:11-28 20:54:22.065   520   818 I ImeTracker: net.kravos.tv:d51c2ce3: onFailed at PHASE_WM_SHOW_IME_RUNNER
+67263:11-28 20:54:22.595  2655  2655 I ImeTracker: net.kravos.tv:678abce2: onShown
+67292:11-28 20:54:22.659  2655  2655 W FrameTracker: Missed SF frame:PREDICTION_ERROR, 10917, 0, CUJ=J<IME_INSETS_ANIMATION::0@1@net.kravos.tv>
+67428:11-28 20:54:29.928   520  1212 I ImeTracker: net.kravos.tv:d7e68be3: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_SOFT_INPUT_BY_BACK_KEY
+67439:11-28 20:54:29.950   520   596 D CoreBackPreview: Window{58add34 u0 net.kravos.tv/net.kravos.tv.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@e347c1c, mPriority=0, mIsAnimationCallback=false}
+67440:11-28 20:54:29.961  2655  2655 I ImeTracker: net.kravos.tv:c90973bc: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+67441:11-28 20:54:29.962   520   818 I ImeTracker: net.kravos.tv:c90973bc: onCancelled at PHASE_SERVER_SHOULD_HIDE
+67442:11-28 20:54:29.962  2655  2655 I ImeTracker: net.kravos.tv:d7e68be3: onHidden
+67444:11-28 20:54:30.209  2655  2655 W FrameTracker: Missed SF frame:PREDICTION_ERROR, 12001, 0, CUJ=J<IME_INSETS_ANIMATION::1@1@net.kravos.tv>
+67452:11-28 20:54:31.126  8126  8126 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+67453:11-28 20:54:31.131  8126  8126 I AndroidRuntime: Using default boot image
+67454:11-28 20:54:31.131  8126  8126 I AndroidRuntime: Leaving lock profiling enabled
+67467:11-28 20:54:31.216  8126  8126 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+67524:11-28 20:54:32.247  8126  8126 D AndroidRuntime: Shutting down VM
+67624:11-28 20:54:33.199   520   542 V WindowManager:     info={id=11 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{7a2e74d Task{c20e382 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0xac56075 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{6637a77 Task{c57e1b6 #8 type=standard A=10192:net.kravos.tv}}} m=TO_BACK f=NONE leash=Surface(name=Task=8)/@0x4a67f9b sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{cc2a8e9 token=android.os.Binder@daf4aed})/@0x5573301 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+67637:11-28 20:54:33.219  2655  2655 I ImeTracker: net.kravos.tv:666e3423: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+67641:11-28 20:54:33.221   520  1212 I ImeTracker: net.kravos.tv:666e3423: onCancelled at PHASE_SERVER_SHOULD_HIDE
+67642:11-28 20:54:33.222  2655  2655 I ImeTracker: net.kravos.tv:8f5b3fa: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+67643:11-28 20:54:33.222  2655  2655 I ImeTracker: net.kravos.tv:8f5b3fa: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+67645:11-28 20:54:33.223  1514  1514 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.tv fieldId=0 fieldName=null extras=null}, true)
+67694:11-28 20:54:40.891  8176  8176 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+67695:11-28 20:54:40.895  8176  8176 I AndroidRuntime: Using default boot image
+67696:11-28 20:54:40.895  8176  8176 I AndroidRuntime: Leaving lock profiling enabled
+67709:11-28 20:54:40.980  8176  8176 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+67755:11-28 20:54:42.013  8176  8176 D AndroidRuntime: Shutting down VM
+67852:11-28 20:54:42.935   520   542 V WindowManager:     info={id=12 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{7a2e74d Task{c20e382 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0xac56075 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{6637a77 Task{c57e1b6 #8 type=standard A=10192:net.kravos.tv}}} m=TO_BACK f=NONE leash=Surface(name=Task=8)/@0x4a67f9b sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{cc2a8e9 token=android.os.Binder@daf4aed})/@0x5573301 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+67894:11-28 20:54:43.029  2655  2655 I ImeTracker: net.kravos.tv:7fde51e1: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT_BY_INSETS_API
+67895:11-28 20:54:43.029  1514  1514 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000003 privateImeOptions=null actionName=SEARCH actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.tv fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=404]}, true)
+67901:11-28 20:54:43.033  1514  1514 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000003 privateImeOptions=null actionName=SEARCH actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.tv fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}]}, false)
+67905:11-28 20:54:43.037  2655  2655 I ImeTracker: net.kravos.tv:547e7295: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+67908:11-28 20:54:43.039  1514  1514 I AndroidIME: AbstractIme.onActivate():86 LatinIme.onActivate() : EditorInfo = inputType=0x8001(Normal) imeOptions=0x2000003 privateImeOptions=null actionName=SEARCH actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.tv fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], IncognitoMode = false, DeviceLocked = false
+67955:11-28 20:54:43.074   520   818 I ImeTracker: net.kravos.tv:7fde51e1: onFailed at PHASE_WM_SHOW_IME_RUNNER
+67956:11-28 20:54:43.074   520   596 D CoreBackPreview: Window{58add34 u0 net.kravos.tv/net.kravos.tv.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@1d01e17, mPriority=0, mIsAnimationCallback=false}
+67988:11-28 20:54:43.109  2655  2655 I ImeTracker: net.kravos.tv:547e7295: onShown
+68093:11-28 20:54:50.983   520  1907 I ImeTracker: net.kravos.tv:dca3029c: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_SOFT_INPUT_BY_BACK_KEY
+68105:11-28 20:54:50.997   520  2022 D CoreBackPreview: Window{58add34 u0 net.kravos.tv/net.kravos.tv.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@6e7025d, mPriority=0, mIsAnimationCallback=false}
+68107:11-28 20:54:51.009  2655  2655 I ImeTracker: net.kravos.tv:aea9b89a: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+68108:11-28 20:54:51.010   520  2022 I ImeTracker: net.kravos.tv:aea9b89a: onCancelled at PHASE_SERVER_SHOULD_HIDE
+68109:11-28 20:54:51.010  2655  2655 I ImeTracker: net.kravos.tv:dca3029c: onHidden
+68111:11-28 20:54:51.259  2655  2655 W FrameTracker: Missed SF frame:PREDICTION_ERROR, 13718, 0, CUJ=J<IME_INSETS_ANIMATION::1@1@net.kravos.tv>
+68118:11-28 20:54:52.178  8223  8223 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+68119:11-28 20:54:52.182  8223  8223 I AndroidRuntime: Using default boot image
+68120:11-28 20:54:52.182  8223  8223 I AndroidRuntime: Leaving lock profiling enabled
+68133:11-28 20:54:52.266  8223  8223 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+68186:11-28 20:54:53.300  8223  8223 D AndroidRuntime: Shutting down VM
+68258:11-28 20:54:54.177  2655  2655 I ImeTracker: net.kravos.tv:162fc4aa: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT_BY_INSETS_API
+68261:11-28 20:54:54.179  1514  1514 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000003 privateImeOptions=null actionName=SEARCH actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.tv fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}]}, false)
+68265:11-28 20:54:54.181  2655  2655 I ImeTracker: net.kravos.tv:f1b6b185: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+68269:11-28 20:54:54.183  1514  1514 I AndroidIME: AbstractIme.onActivate():86 LatinIme.onActivate() : EditorInfo = inputType=0x8001(Normal) imeOptions=0x2000003 privateImeOptions=null actionName=SEARCH actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.tv fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], IncognitoMode = false, DeviceLocked = false
+68296:11-28 20:54:54.199   520  2022 I ImeTracker: net.kravos.tv:162fc4aa: onFailed at PHASE_WM_SHOW_IME_RUNNER
+68303:11-28 20:54:54.222   520  2022 D CoreBackPreview: Window{58add34 u0 net.kravos.tv/net.kravos.tv.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@e9108fb, mPriority=0, mIsAnimationCallback=false}
+68312:11-28 20:54:54.327  2655  2655 I ImeTracker: net.kravos.tv:f1b6b185: onShown
+68314:11-28 20:54:54.392  2655  2655 W FrameTracker: Missed SF frame:PREDICTION_ERROR, 13989, 0, CUJ=J<IME_INSETS_ANIMATION::0@1@net.kravos.tv>
+68357:11-28 20:55:16.333   520  1907 I ImeTracker: net.kravos.tv:6f7e0b74: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_SOFT_INPUT_BY_BACK_KEY
+68367:11-28 20:55:16.349   520  1907 D CoreBackPreview: Window{58add34 u0 net.kravos.tv/net.kravos.tv.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@ccdba3a, mPriority=0, mIsAnimationCallback=false}
+68369:11-28 20:55:16.376  2655  2655 I ImeTracker: net.kravos.tv:be1e1239: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+68370:11-28 20:55:16.377   520   818 I ImeTracker: net.kravos.tv:be1e1239: onCancelled at PHASE_SERVER_SHOULD_HIDE
+68371:11-28 20:55:16.377  2655  2655 I ImeTracker: net.kravos.tv:6f7e0b74: onHidden
+68373:11-28 20:55:16.577  2655  2655 W FrameTracker: Missed SF frame:PREDICTION_ERROR, 23355, 0, CUJ=J<IME_INSETS_ANIMATION::1@1@net.kravos.tv>
